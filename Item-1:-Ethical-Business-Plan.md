@@ -44,6 +44,16 @@ The main ethical issues for this OKR are privacy risk, pressure on athletes, and
 
 <img width="698" height="281" alt="Screenshot 2026-04-09 113640" src="https://github.com/user-attachments/assets/e5d7ebc8-eed2-44d8-99ec-40a43e1ec314" />
 
+Analysis of Ethical Impact Risk:
+
+* Athletes Stakeholder: The financial risk is low because using the app does not directly cause money loss. The privacy risk is high because training and recovery check ins can reveal personal health style information. The conflicting interest risk is mid because athletes may want safety and privacy while teams may focus on performance and availability. The violation of rights risk is mid because athletes can feel pressured to use the app or share info even if the app says it is optional.
+
+* Coaches and Teams Stakeholder: The financial risk is mid because misuse of the tool can create complaints and wasted spending. The privacy risk is mid because dashboards can expose athlete details if access is not limited. The conflicting interest risk is high because short term winning goals can conflict with long term athlete health. The violation of rights risk is mid because team rules or pressure can make athletes feel forced to participate or share.
+
+* Medical Staff Stakeholder: The financial risk is low because they usually are not the ones paying for the app and they use it as support. The privacy risk is mid because they should only see what the athlete agreed to share and they may be responsible for handling sensitive info correctly. The conflicting interest risk is mid because medical staff may recommend rest while coaches may push training. The violation of rights risk is low because medical staff normally follow consent and care standards but it can still become a problem if teams try to override athlete choice.
+
+* Company Stakeholder: The financial risk is high because a breach or misuse can destroy trust and lead to legal costs. The privacy risk is mid because the company stores user data and must protect it. The conflicting interest risk is high because growth goals can push the company to collect more data or share more widely than needed. The violation of rights risk is mid because product defaults or team contracts could reduce athlete control if they are designed badly.
+
 
 1.C.1.4 OKR 1 Ethical Safeguards:
 
