@@ -147,6 +147,25 @@ Another issue is misleading or incomplete data collection. If survey responses a
 There is also a pressure-related concern. In team environments, athletes may feel influenced by coaches or teammates when answering surveys, leading them to give higher ratings than they actually believe. This could result in inaccurate data that does not reflect true user experience.
 A similar real world issue can be seen in the Flo Health case, where the company “shared health information of its users with outside data analytics providers after promising such information would be kept private” [4]. While this case focuses on privacy, it highlights how misleading practices and lack of transparency can break user trust. In this OKR, if satisfaction metrics are not collected honestly and transparently, it could lead to false conclusions about the system’s effectiveness.
 <img width="1274" height="532" alt="image" src="https://github.com/user-attachments/assets/b01ec0cd-db85-42a4-b515-6456d6839b16" />
+Analysis of Ethical Impact Risk:
+
+Athletes Stakeholder:
+The financial risk is low because the satisfaction metric does not directly impact athlete income. The privacy risk is high because survey responses and system use are tied to sensitive performance and health data. The conflicting interest risk is high because athletes may feel pressure to give positive feedback in team environments even if their experience is negative. The violation of rights risk is mid because athletes may not feel fully free to give honest responses or opt out of surveys.
+
+Coaches/Trainers Stakeholder:
+The financial risk is low because coaches are not directly affected financially by survey outcomes. The privacy risk is low since they are not the primary source of sensitive data. The conflicting interest risk is high because coaches may benefit from higher satisfaction scores that support continued use of the system, even if issues exist. The violation of rights risk is low because they are not the primary group whose rights are affected.
+
+Sports Organizations (Schools/Teams) Stakeholder:
+The financial risk is mid because misleading satisfaction results could lead to poor decisions or reputational harm. The privacy risk is high because organizations are responsible for overseeing how athlete data and survey responses are handled. The conflicting interest risk is high since organizations may prioritize positive results over accurate reporting. The violation of rights risk is mid because team environments may influence how freely athletes can respond.
+
+Medical Staff Stakeholder:
+The financial risk is low because they use the system as a support tool. The privacy risk is low since access should be limited to approved data. The conflicting interest risk is mid because they may rely on satisfaction data that does not fully reflect system effectiveness. The violation of rights risk is low because their role focuses on athlete care and consent.
+
+Company (LARHGuard) Stakeholder:
+The financial risk is high because inaccurate satisfaction data can lead to poor product decisions, loss of trust, or legal issues. The privacy risk is mid because the company collects and stores user data. The conflicting interest risk is high because the company has a strong incentive to meet the 80% target, which may influence how data is interpreted. The violation of rights risk is mid if survey methods or product design reduce honest user input.
+
+Government/Regulators Stakeholder:
+The financial risk is low because they are not directly impacted financially. The privacy risk is low since they do not manage the data directly. The conflicting interest risk is mid as they must balance innovation with fair data practices. The violation of rights risk is low because their role is to enforce protections rather than create risk.
 
 1.C.4.4 OKR 4 Ethical Safeguards:
 
