@@ -83,6 +83,8 @@ An ethical issue with improving injury risk prediction accuracy is that inaccura
 
 * Physical Therapists: PT’s also face moderate financial risk because if they rely on false negatives and clear an athlete who would later suffer a major injury they could face malpractice. Privacy risk is low since inaccurate predictions don't involve privacy breaches. Conflicting interest risk is moderate because team physicians face a dual loyalty between the athletes health and the teams management pressure to clear players earlier than medically advisable and the app's predictions could be used to justify that decision. Violation of rights risk is low as medical professionals are bound by ethical codes to prioritize patient well being and the app does not violate any rights unless professionals misuse it.
 
+* LARHGuard Company: The company faces high financial risk because a high-profile false negative causing a serious athlete injury would trigger lawsuits, reputational damage, loss of team contracts, and customer churn, while false positives leading to unnecessary benching would also erode trust and revenue. Privacy risk is low since inaccurate predictions do not involve data breaches or unauthorized sharing. Conflicting interest risk is high because the company has a strong incentive to market predictions as highly accurate to drive sales, which conflicts with transparent communication about false positive and negative rates, creating a tension between profit maximization and ethical honesty. Violation of rights risk is low as the company does not directly violate athlete rights unless it deliberately obscures known flaws or fails to warn users about prediction limitations.
+
 
 1.C.2.4 OKR 2 Ethical Safeguards:
 
