@@ -171,7 +171,9 @@ A key ethical issue for this OKR is bias in measuring user satisfaction. Because
 Another issue is misleading or incomplete data collection. If survey responses are optional, only users who had positive experiences may respond, which would artificially increase the satisfaction score. This creates a scenario where the company believes it has reached 80% satisfaction, but the result is skewed by who chose to respond.
 There is also a pressure-related concern. In team environments, athletes may feel influenced by coaches or teammates when answering surveys, leading them to give higher ratings than they actually believe. This could result in inaccurate data that does not reflect true user experience.
 A similar real world issue can be seen in the Flo Health case, where the company “shared health information of its users with outside data analytics providers after promising such information would be kept private” [4]. While this case focuses on privacy, it highlights how misleading practices and lack of transparency can break user trust. In this OKR, if satisfaction metrics are not collected honestly and transparently, it could lead to false conclusions about the system’s effectiveness.
+
 <img width="1274" height="532" alt="image" src="https://github.com/user-attachments/assets/b01ec0cd-db85-42a4-b515-6456d6839b16" />
+
 Analysis of Ethical Impact Risk:
 
 * Athletes Stakeholder: The financial risk is low because the satisfaction metric does not directly impact athlete income. The privacy risk is high because survey responses and system use are tied to sensitive performance and health data. The conflicting interest risk is high because athletes may feel pressure to give positive feedback in team environments even if their experience is negative. The violation of rights risk is mid because athletes may not feel fully free to give honest responses or opt out of surveys.
