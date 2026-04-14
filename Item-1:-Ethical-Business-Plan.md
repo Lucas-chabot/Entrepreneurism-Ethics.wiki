@@ -1,12 +1,12 @@
 1: Ethical Business Plan 
 
-A. Company Name:
+1.A. Company Name:
 
 LARHGuard Technologies, Inc.
 
 Note: LARH stands for Load-Aware Athletic Rehab & Health.
 
-B. Long-Term Vision Statement:
+1.B. Long-Term Vision Statement:
 
 Goals:
 
