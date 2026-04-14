@@ -8,19 +8,19 @@ Note: LARH stands for Load-Aware Athletic Rehab & Health.
 
 1.B. Long-Term Vision Statement:
 
-Goals:
+1.B.1 Goals:
 
 LARHGuard’s long-term goal is to help athletes prevent injuries before they happen, not just deal with them after someone gets hurt. We want to build technology that can detect early signs of injury risk by analyzing factors such as training load, movement patterns, and recovery habits. The main product will be a simple app that athletes use to log training and recovery, and to view a weekly summary. The goal is to reduce common injuries and the time athletes are out. It also aims to reduce the risk of repeat injuries after athletes return to play. Over time, we want the system to be helpful for sports teams and for medical professionals. That way, training and treatment decisions can be based on clearer information. We also want the product to work for everyday use. Many athletes do not have consistent access to medical staff, especially outside of pro sports. We want injury prevention support to be easier to access for college athletes, club teams, and serious amateur athletes, too.
 
-Idea Origination:
+1.B.2 Idea Origination:
 
 The idea came from a need we noticed in sports. Many athletes push through pain or ignore minor warning signs because they want to keep playing. Then the injury gets worse, and they end up missing more time. It also feels like the sports and medical sides do not always connect well. Coaches may track training data, but that does not always clearly tie to injury risk. Medical staff may give rehab advice, but they do not always see the full day-to-day training picture. That creates a gap between the sports and medical sides. We wanted to build something that better connects those two sides. The goal is to give useful info earlier so athletes can make safer choices and get support sooner. This helps avoid waiting until the problem becomes serious.
 
-Purpose/Values/Mission: 
+1.B.3 Purpose/Values/Mission: 
 
 The purpose of LARHGuard is to protect athletes while they train and compete. Our mission is to build a tech tool that helps prevent injuries by turning training and movement data into simple warnings and suggestions people can actually use. The product should be easy to understand so athletes and coaches do not get stuck on medical terms. It should support better decisions, but it should not act like a doctor or replace medical professionals. Our values are safety, honesty, and trust. We will be clear about what the system can and cannot do. We also care about privacy since athlete health data is personal. Athletes should know what is being tracked and why. The data should not be used against them. Over time, we want teams and medical partners to trust the tool since it stays accurate and keeps the athlete first.
 
-Key Questions:
+1.B.4 Key Questions:
 
 Are we actually helping athletes stay healthy and miss less time? Are we protecting athlete data and keeping it private? Are our injury risk alerts accurate and fair for different athletes and different sports? These questions will guide our choices as we grow and help us stay focused on doing this the right way.
 
