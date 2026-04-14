@@ -108,23 +108,45 @@ OKR 4:
 
 1.C.4.1 OKR 4 Objective and Key Result:
 
-Our company LARHGuard aims to progress its injury prevention training technology within the first year by deploying the system to organized sports teams. The goal is to demonstrate that training and movement data can be translated into clear warnings and training suggestions that help reduce injury risk while remaining easy for athletes and coaches to understand. LARHGuard primarily targets teenage and young adult athletes between ages 15 and 30 who participate in organized sports such as soccer, football, track, and cycling. These athletes may come from high school teams, college programs, and private sports clubs, representing a wide range of income levels and diverse racial and gender backgrounds.
-
-Primary stakeholders include athletes and coaches, who will directly use the system during training and will rely on its insights to guide safer training decisions. Sports medicine staff may also use the data to better understand injury risk patterns. Additional stakeholders include schools, universities, sports organizations, and athletic leagues that may adopt the system to improve athlete safety. Government bodies and regulators are also stakeholders because athlete health and performance data must comply with privacy and data protection laws.
+By the end of year 1, LARHGuard will validate that its injury risk alert system is understandable and useful in real training environments by achieving at least 80% positive user satisfaction among athletes and coaches across 10 to 15 pilot teams. Positive satisfaction will be defined as users reporting that alerts are clear, easy to understand, and helpful for making safer training decisions during regular training sessions.
+This milestone directly involves LARHGuard’s core customers, which include teenage and young adult athletes between ages 15 and 30 who participate in organized sports such as soccer, football, track, and cycling. These athletes may come from high school programs, college teams, and private or club organizations, representing a wide range of income levels from lower income public school athletes to higher income club athletes. The user base also includes diverse racial and gender backgrounds, and the system must work consistently across these groups. Their main interest is improving performance while reducing injury risk, but they may also be concerned about how their data is used.
+Coaches and trainers are key stakeholders because they will use the system’s alerts to adjust training intensity and monitor athlete workload. Their decisions directly affect athlete safety and performance. Sports medicine staff are also stakeholders because they may use the data to better understand injury risk and support treatment decisions. Schools, universities, and sports organizations are additional stakeholders because they may adopt the system to improve athlete safety, but they also have responsibility for how athlete data is managed. Government and regulatory bodies are stakeholders as well because athlete performance and health data must comply with privacy and data protection laws.
+The relationship between these stakeholders is centered on the use of athlete data to support safer training decisions. Athletes provide the data, coaches and trainers use the alerts to guide training, medical staff may use the information to support health decisions, and organizations oversee how the system is implemented. LARHGuard must balance these relationships by ensuring the system is clear, useful, and trustworthy so that it supports athletes without being misused or misunderstood.
 
 1.C.4.2 OKR 4 Metric(s) with Experimentation: 
 
-The main success metric for the first year will be achieving at least 80% customer satisfaction among athletes and coaches using LARHGuard. Satisfaction will be measured through surveys evaluating ease of use, clarity of alerts, usefulness of injury risk recommendations, and trust in how athlete data is handled.
+The primary metric for this OKR is user satisfaction, measured as the percentage of athletes and coaches who report positive feedback on the clarity, usefulness, and trustworthiness of LARHGuard’s injury risk alerts. Satisfaction will be calculated as a percentage from a structured survey, where responses are converted into a 0% to 100% score. The target is to achieve at least 80% positive satisfaction across all pilot users.
 
-To test this metric, LARHGuard will run a pilot program with 10–15 sports teams over one full training season. Athletes will wear compatible sensors or tracking devices during training sessions while the system analyzes workload and movement patterns. Coaches will receive simple alerts when the system detects potential injury risk based on workload patterns or fatigue indicators.
+To measure this, LARHGuard will conduct a pilot program with 10 to 15 sports teams over one full training season. During this period, athletes will use the system in real training environments while coaches receive alerts based on workload and fatigue patterns.
 
-At the end of the pilot program, athletes and coaches will complete surveys rating the system on usability, usefulness, and trust. If 80% or more users report positive satisfaction, the product will be considered validated for broader expansion.
+At the end of each week, users will complete a short in-app survey using a 1 to 10 scale, where 1 is the lowest and 10 is the highest. The survey will include the following questions:
+
+How easy were the injury risk alerts to understand?
+How useful were the alerts for making training decisions?
+How clearly did the system explain why an alert was triggered?
+How much do you trust the alerts provided by the system?
+How confident are you using this system during training?
+
+The overall satisfaction score will be calculated by averaging responses from questions 1 to 5 across all users, then converting the result into a percentage by multiplying by 10. For example, an average score of 8.2 would equal 82% satisfaction. The OKR will be considered successful if the average satisfaction score is 80% or higher.
+
+A second supporting metric is alert comprehension accuracy, measured through a follow-up question after alerts appear. Users will be asked:
+
+What was the main reason for this alert? (multiple choice)
+
+Their answer will be compared to the system’s actual reasoning. The percentage of correct responses will indicate how well users understand the alerts. The target is at least 75% correct comprehension.
+
+To further validate these metrics, LARHGuard will run a usability observation experiment with a smaller group of 20 to 30 athletes and coaches. Participants will be asked to complete tasks such as reviewing an alert and deciding whether to adjust training. Researchers will observe whether users can correctly interpret alerts without assistance, how long it takes them to respond, and whether they show confusion or hesitation. This experiment will help identify usability issues that may not appear in survey data.
+
+Together, these experiments ensure that the system is not only liked by users, but also clearly understood and effectively used in real training situations.
+
 
 1.C.4.3 OKR 4 Ethical Impact(s)/Issue(s): 
 
-One of the main ethical concerns with LARHGuard is the collection and use of athlete performance and health data. Because the system tracks movement, workload, and potential injury risk, it involves handling sensitive personal information that could be misused or accessed without proper protection. Athletes may worry that this data could be used against them, such as affecting playing time, team selection, or future opportunities. This concern is especially important for younger or student athletes who may not fully understand how their data is being used. Research supports this risk, stating that “privacy and data ethics emerged as significant… highlighting risks related to the misuse of athletes’ sensitive data” [5]. If not handled carefully, these issues could reduce trust in the system and limit adoption by teams and organizations.
-Another ethical concern involves misinterpretation of the system’s alerts. Coaches might treat the system’s suggestions as medical advice even though LARHGuard is not intended to replace doctors. If the system produces inaccurate warnings or false positives, it could lead to unnecessary training restrictions or incorrect assumptions about an athlete’s health.
-There is also the potential issue of data bias or unequal representation. If the system’s models are trained on limited athlete populations, it may not accurately represent athletes from different body types, genders, or racial backgrounds. This could lead to inaccurate injury risk predictions for certain groups.
+A key ethical issue for this OKR is bias in measuring user satisfaction. Because success is defined as achieving at least 80% positive satisfaction, there is a risk that the results do not accurately represent all users. For example, if the pilot group mainly includes athletes who are more comfortable with technology, they may report higher satisfaction scores than other groups. This could make the system appear more effective than it actually is for a broader population.
+Another issue is misleading or incomplete data collection. If survey responses are optional, only users who had positive experiences may respond, which would artificially increase the satisfaction score. This creates a scenario where the company believes it has reached 80% satisfaction, but the result is skewed by who chose to respond.
+There is also a pressure-related concern. In team environments, athletes may feel influenced by coaches or teammates when answering surveys, leading them to give higher ratings than they actually believe. This could result in inaccurate data that does not reflect true user experience.
+A similar real world issue can be seen in the Flo Health case, where the company “shared health information of its users with outside data analytics providers after promising such information would be kept private” [4]. While this case focuses on privacy, it highlights how misleading practices and lack of transparency can break user trust. In this OKR, if satisfaction metrics are not collected honestly and transparently, it could lead to false conclusions about the system’s effectiveness.
+<img width="1274" height="532" alt="image" src="https://github.com/user-attachments/assets/b01ec0cd-db85-42a4-b515-6456d6839b16" />
 
 1.C.4.4 OKR 4 Ethical Safeguards:
 
