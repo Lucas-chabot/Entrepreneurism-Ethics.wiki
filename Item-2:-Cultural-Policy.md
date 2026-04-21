@@ -11,4 +11,8 @@ What we fear most is becoming the kind of company that says it puts athletes fir
 
 2.C.
 
-Summary: Athlete-first, honest, safe and accountable.
+Summary: 
+1. Athlete-first
+2. Honest
+3. Safe 
+4. Accountable
