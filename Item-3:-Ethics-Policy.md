@@ -1,19 +1,19 @@
 3.A. Core Items:
 
  Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
-1. Athlete Safety First
+1. **Athlete Safety First:** 
 LARHGuard is built to prevent injuries and reduce harm. If there is ever a tradeoff between performance and safety, the product should lean toward safety. Alerts and suggestions should support safer training choices instead of pushing athletes to take risks.
-2. Honest Limits and No Medical Claims
+2. **Honest Limits and No Medical Claims:**
 The app is not a doctor. It can support better decisions, but it cannot diagnose injuries or clear someone to play. We will avoid absolute wording like “safe” and instead explain what factors might be raising risk. If pain or symptoms get worse, the app should encourage the athlete to talk to a trainer, physical therapist, or doctor.
-3. Privacy and Data Minimization
+3. **Privacy and Data Minimization:**
 Training and recovery check ins are personal, so we treat them as sensitive data. We only collect what we need for the weekly summary and risk trends. We avoid collecting extra data just because it might be useful later, and we limit how long data is stored.
-4. Consent and Athlete Control Over Sharing
+4. **Consent and Athlete Control Over Sharing:**
 Athletes control who can see their information. Detailed check ins stay private by default. If athletes choose to share with coaches or medical staff, the app should clearly show what is being shared and who will see it. Athletes should also be able to stop sharing later.
-5. No Pressure and No Punishment
+5. **No Pressure and No Punishment:**
 LARHGuard should be used to support athlete safety, not to pressure athletes or punish them. We will design the app so detailed check ins stay private by default and athletes control what they share. We also expect teams to have clear rules so the app does not become something athletes feel forced to use.
-6. Fairness Across Athletes and Sports
+6. **Fairness Across Athletes and Sports:**
 The system should work across different sports and different groups of athletes. We will watch for unfair patterns like certain groups getting more false alerts or lower accuracy. If we find bias or unequal results, we treat it as a serious issue and fix it.
-7. Security and Accountability
+7. **Security and Accountability:**
 We protect athlete data with strong security and limited access. We also keep logs so misuse can be investigated if a problem comes up. If we find a privacy issue or harmful misuse, we respond quickly, notify the right people, and fix the problem.
 
 3.B. Board:
