@@ -24,7 +24,7 @@ The purpose of LARHGuard is to protect athletes while they train and compete. Ou
 
 Are we actually helping athletes stay healthy and miss less time? Are we protecting athlete data and keeping it private? Are our injury risk alerts accurate and fair for different athletes and different sports? These questions will guide our choices as we grow and help us stay focused on doing this the right way.
 
-1C:
+1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
 
 OKR 1: 
 
