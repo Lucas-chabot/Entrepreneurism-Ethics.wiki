@@ -9,9 +9,7 @@ At LARHGuard, we love the idea of technology being used to genuinely protect peo
 We also love accessibility and practical impact. Too often, advanced sports technology only benefits elite athletes or wealthy organizations. LARHGuard should have a culture that stays grounded in the belief that injury prevention support should be understandable and available to more people, including college athletes, club athletes, and serious amateurs. That means building tools that are useful in real life, not just impressive on paper. We want our culture to reward clarity, humility, and responsibility. If something is confusing, unfair, or likely to be misused, our team should feel expected to speak up.
 What we fear most is becoming the kind of company that says it puts athletes first while quietly rewarding decisions that put growth, data collection, or institutional pressure first. We fear building a culture where privacy becomes an afterthought, where coaches or organizations use athlete data in harmful ways, or where the company overstates what the technology can actually do. We also fear silence inside the company. If employees feel they cannot question a design choice, a partnership, or a data practice, then the culture becomes dangerous. Because of that, LARHGuard should be a company where ethical concerns are taken seriously early, not only after harm happens. Our culture should be ambitious, but never at the cost of trust.
 
-2.C.
-
-Summary: 
+2.C. Summary: 
 1. Athlete-first
 2. Honest
 3. Safe 
